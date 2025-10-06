@@ -10,7 +10,7 @@
 
 ###
 
-<h5 align="left">🎓I’m currently pursuing BTech in Computer Engineering<br>👯 I’m looking for internships in field of Web development & AI.</h5>
+<h4 align="left">🎓I’m currently pursuing BTech in Computer Engineering<br>👯 I’m looking for internships in field of Web development & AI.</h4>
 
 ###
 
